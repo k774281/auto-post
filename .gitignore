@@ -1,0 +1,36 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories and files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Build directories
+build/
+dist/
+
+# Log files
+*.log
+debug.log
+
+# Plugin specific
+.agent/
+*.zip
+
+# Environment / Secrets
+.env
+.env.*

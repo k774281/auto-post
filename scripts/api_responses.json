@@ -1,0 +1,54 @@
+[
+  {
+    "url": "https://console.cloudinary.com/console/api/v1/collections/public/dltzckblo/512e80bd687e2d2577ef3f3ebb39c328/collection_info",
+    "data": {
+      "id": "512e80bd687e2d2577ef3f3ebb39c328",
+      "owner": {
+        "first_name": "RINA",
+        "last_name": "LFL",
+        "status": "active"
+      },
+      "collection_name": "BxG7Fw3byf",
+      "collection_description": null,
+      "collection_kind": "temp",
+      "custom_logo_path": "7d6c895e1aa6819ae51d9d78055d385f",
+      "link_expired_at": "2026-03-18T09:28:52Z",
+      "last_modified_at": "2026-03-11T09:28:52Z",
+      "created_at": "2026-03-11T09:28:50Z",
+      "shared_presets": [],
+      "preferences": {
+        "locale": null,
+        "prevent_download_original": false,
+        "theme": {
+          "primary_color": null,
+          "primary_color_dark": null
+        },
+        "logo": {}
+      },
+      "flags": {
+        "localization_enabled": true,
+        "folder_decoupling_enabled": true
+      },
+      "total_count": 0,
+      "total_count_truncated": false,
+      "download_assets_limit": 1000,
+      "allowed_search_fields": [
+        {
+          "property": "resourceType"
+        },
+        {
+          "property": "format"
+        },
+        {
+          "property": "bytes"
+        },
+        {
+          "property": "dimensions"
+        },
+        {
+          "property": "createdAt"
+        }
+      ]
+    }
+  }
+]
